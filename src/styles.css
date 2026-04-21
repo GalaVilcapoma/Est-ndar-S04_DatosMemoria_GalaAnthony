@@ -1,1 +1,178 @@
-/* You can add global styles to this file, and also import other style files */
+/* Fondo general */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f4f6f9;
+}
+
+
+/* Contenedor principal */
+.container {
+  max-width: 800px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+/* Título */
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+
+/* Formulario */
+.formulario {
+  display: grid;
+  grid-template-columns: 1fr 1fr 100px auto auto;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+
+/* Inputs */
+input {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #dcdcdc;
+  transition: 0.2s;
+}
+
+
+input:focus {
+  outline: none;
+  border-color: #1976d2;
+  box-shadow: 0 0 4px rgba(25,118,210,0.3);
+}
+
+
+/* Botones generales */
+button {
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  color: white;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+
+button:hover {
+  opacity: 0.9;
+}
+
+
+/* Botón principal */
+button:not(.editar):not(.eliminar):not(.cancelar):not(.icon-btn) {
+  background: #1976d2;
+}
+
+
+/* Botón cancelar */
+.cancelar {
+  background: #757575;
+}
+
+
+/* Tabla */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+
+/* Encabezado */
+thead {
+  background: #1976d2;
+  color: white;
+}
+
+
+th, td {
+  padding: 12px;
+  text-align: center;
+}
+
+
+/* Filas */
+tbody tr {
+  border-bottom: 1px solid #eee;
+  transition: 0.2s;
+}
+
+
+tbody tr:hover {
+  background: #f1f7ff;
+}
+
+
+/* Fila en edición */
+.editando {
+  background: #e3f2fd !important;
+}
+
+
+/* Mensaje vacío */
+.vacio {
+  text-align: center;
+  color: #888;
+  margin-top: 10px;
+}
+
+
+/* Celda de acciones */
+td.acciones {
+  display: table-cell; 
+  text-align: center;
+  vertical-align: middle;
+}
+
+
+/* Contenedor interno */
+.acciones {
+   justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+
+/* Botones circulares */
+.icon-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+   align-items: center;
+  justify-content: center;
+  background: #ccc;
+  cursor: pointer;
+  transition: 0.2s;
+  color: white;
+  padding: 0;
+}
+
+
+/* Ícono */
+.icon-btn .material-icons {
+  font-size: 18px;
+}
+
+
+/* Hover animación */
+.icon-btn:hover {
+  transform: scale(1.1);
+}
+
+
+/* Colores específicos */
+.editar {
+  background: #ffa000;
+}
+
+
+.eliminar {
+  background: #d32f2f;
+}
+
